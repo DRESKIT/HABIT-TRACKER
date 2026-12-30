@@ -1,8 +1,11 @@
-const CACHE_NAME = "habit-tracker-v2";
+const CACHE_NAME = "habit-tracker-v3";
 const ASSETS = [
   "./",
   "./index.html",
-  "./manifest.json"
+  "./manifest.json",
+  "./icon-192.png",
+  "./icon-512.png",
+  "./icon.svg"
 ];
 
 self.addEventListener("install", (event) => {
